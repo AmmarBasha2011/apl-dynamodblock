@@ -1,0 +1,20 @@
+{
+  "name": "dynamodblock",
+  "package": "dynamodblock",
+  "version": "1.0.0",
+  "title": "مكتبة dynamodblock للغة APL",
+  "description": "مكتبة dynamodblock للغة APL. كلمات عربية للغة APL تلف حزمة dynamodblock.",
+  "entry": "dynamodblock_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dynamodblock"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dynamodblock"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dynamodblock"
+}
