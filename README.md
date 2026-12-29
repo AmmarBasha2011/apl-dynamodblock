@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة dynamodblock للغة APL
 
 مكتبة dynamodblock للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `dynamodblock`.
